@@ -4,15 +4,15 @@ Proyectos prácticos de datos aplicados a **mejora continua** en una planta proc
 
 > **Datos sintéticos.** Todos los datos fueron generados por un script con fines de práctica. No provienen de ninguna empresa real.
 
-## Para qué puesto es y qué demuestra
+## Qué se practica en cada proyecto
 
-Preparé este portafolio para postular a **Trainee de Mejora Continua** en una planta procesadora de camarón. Cada requisito del puesto tiene al menos un proyecto que lo demuestra:
+Estas prácticas recorren el trabajo de un área de mejora continua: desde ordenar los datos hasta automatizar el reporte diario.
 
-| Requisito del puesto | Dónde se ve | Ejemplo concreto |
+| Habilidad | Dónde se ve | Ejemplo concreto |
 |---|---|---|
-| Apoyar proyectos de **mejora de procesos** | Proyecto 3 | Ciclo DMAIC completo sobre la merma: Pareto, gráficos de control, Cpk, Ishikawa, 5 porqués e informe A3 con propuestas |
-| Apoyar proyectos de **automatización** | Proyectos 1 y 5 | Limpieza de datos con 17 reglas automáticas; reporte diario que se arma y se envía solo a las 7:00 |
-| Uso de herramientas de **inteligencia artificial** | Proyecto 5 | La IA redacta las observaciones solo con indicadores, con verificación de números contra alucinaciones y respaldo sin IA |
+| **Mejora de procesos** | Proyecto 3 | Ciclo DMAIC completo sobre la merma: Pareto, gráficos de control, Cpk, Ishikawa, 5 porqués e informe A3 con propuestas |
+| **Automatización** | Proyectos 1 y 5 | Limpieza de datos con 17 reglas automáticas; reporte diario que se arma y se envía solo a las 7:00 |
+| Uso de **inteligencia artificial** | Proyecto 5 | La IA redacta las observaciones solo con indicadores, con verificación de números contra alucinaciones y respaldo sin IA |
 | **Indicadores** y seguimiento de la operación | Proyectos 2 y 4 | 12 consultas SQL de KPIs; dashboard con semáforo por línea y alertas automáticas |
 | **Calidad de los datos** antes de decidir | Proyectos 1, 2 y 5 | Reglas que corrigen lo seguro y separan lo dudoso, con trazabilidad de cada cambio |
 | **Documentar y comunicar** con claridad | Todos | Un README por proyecto pensado para quien no programa, informe A3 para el jefe de planta y reporte PDF de 2 páginas |

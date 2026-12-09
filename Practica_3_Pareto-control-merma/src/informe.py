@@ -95,7 +95,7 @@ def generar_informe_a3(r: dict) -> str:
     return f"""# Informe A3 · Reducción de merma en planta procesadora de camarón
 
 **Periodo analizado:** {inicio:%d-%m-%Y} al {fin:%d-%m-%Y} · **Lotes:** {_n(len(datos))} · **Fuente:** {r["fuente"]}
-**Preparado por:** Trainee de Mejora Continua · **Método:** DMAIC
+**Preparado por:** Área de Mejora Continua · **Método:** DMAIC
 
 {nota_datos}
 
@@ -143,10 +143,10 @@ Al **{fecha_meta}**:
 ## 6. Plan de implementación
 | Qué | Quién | Cuándo |
 |---|---|---|
-| Validar hipótesis en piso (observación y entrevistas) | Trainee MC + supervisores | {semana(1)} |
+| Validar hipótesis en piso (observación y entrevistas) | Mejora continua + supervisores | {semana(1)} |
 | Auditoría de {linea_peor}-{turno_peor} y ajuste de la clasificadora | Mantenimiento + supervisor de noche | {semana(2)} |
 | Registro de hora de cosecha y temperatura de llegada | Calidad + recepción | {semana(3)} |
-| Estándar de espera e hielo; capacitación de operadores | Jefe de producción + Trainee MC | {semana(4)} |
+| Estándar de espera e hielo; capacitación de operadores | Jefe de producción + mejora continua | {semana(4)} |
 | Programación de descarga por capacidad de línea | Jefe de planta + recepción | {semana(6)} |
 | Revisión de resultados y ajuste del plan | Jefe de planta + equipo | {fecha_meta} |
 

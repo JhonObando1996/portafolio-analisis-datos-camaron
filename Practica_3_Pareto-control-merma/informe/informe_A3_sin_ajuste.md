@@ -1,7 +1,7 @@
 # Informe A3 · Reducción de merma en planta procesadora de camarón
 
 **Periodo analizado:** 01-09-2026 al 30-11-2026 · **Lotes:** 1.097 · **Fuente:** PostgreSQL (v_lotes)
-**Preparado por:** Trainee de Mejora Continua · **Método:** DMAIC
+**Preparado por:** Área de Mejora Continua · **Método:** DMAIC
 
 > **Datos sintéticos** del proyecto 1, sin ajuste. Los límites de especificación son supuestos.
 
@@ -51,10 +51,10 @@ Al **30-03-2027**:
 ## 6. Plan de implementación
 | Qué | Quién | Cuándo |
 |---|---|---|
-| Validar hipótesis en piso (observación y entrevistas) | Trainee MC + supervisores | 07-12-2026 |
+| Validar hipótesis en piso (observación y entrevistas) | Mejora continua + supervisores | 07-12-2026 |
 | Auditoría de L4-Noche y ajuste de la clasificadora | Mantenimiento + supervisor de noche | 14-12-2026 |
 | Registro de hora de cosecha y temperatura de llegada | Calidad + recepción | 21-12-2026 |
-| Estándar de espera e hielo; capacitación de operadores | Jefe de producción + Trainee MC | 28-12-2026 |
+| Estándar de espera e hielo; capacitación de operadores | Jefe de producción + mejora continua | 28-12-2026 |
 | Programación de descarga por capacidad de línea | Jefe de planta + recepción | 11-01-2027 |
 | Revisión de resultados y ajuste del plan | Jefe de planta + equipo | 30-03-2027 |
 
