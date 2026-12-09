@@ -1,0 +1,18 @@
+# Secretos
+.env
+
+# Archivos que genera cada ejecución
+entrada/*
+procesados/*
+reportes/*
+logs/*
+historico/
+!entrada/.gitkeep
+!procesados/.gitkeep
+!reportes/.gitkeep
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,50 @@
+# Configuración del reporte diario de producción.
+# Todo lo que cambia de una planta a otra está aquí, no en el código.
+
+planta: "Planta procesadora de camarón (ejemplo con datos sintéticos)"
+
+# Metas de merma máxima por proceso, en % del peso recibido.
+# SUPUESTOS para el ejercicio (las mismas de los proyectos 3 y 4).
+metas_merma_pct:
+  Entero: 6.0
+  Cola: 38.0
+  Pelado: 48.0
+
+# Días anteriores contra los que se compara el día del reporte
+dias_comparacion: 7
+
+# Turnos que deberían llegar cada día (uno por archivo)
+turnos_esperados: ["Mañana", "Tarde", "Noche"]
+
+# Carpetas (relativas a la carpeta del proyecto)
+rutas:
+  entrada: entrada
+  procesados: procesados
+  reportes: reportes
+  logs: logs
+  historico: historico/lotes_validados.csv
+  plantilla: plantillas/reporte.html
+
+# Redacción de observaciones con IA (API de Claude).
+# Viene APAGADA para que el proyecto no genere ningún costo:
+# las observaciones las escribe el respaldo automático basado en reglas.
+# Para activarla: poner usar_ia: true y una ANTHROPIC_API_KEY en el archivo .env
+ia:
+  usar_ia: false
+  modelo: "claude-opus-5-5"
+  esfuerzo: "low"              # low | medium | high: tarea sencilla, basta "low"
+  max_tokens: 4000             # tope de tokens de salida por reporte
+  timeout_segundos: 60
+  # Precios en USD por millón de tokens, para estimar el costo en el log.
+  # Revisar la página de precios de Anthropic antes de usarlo en serio.
+  precio_entrada_usd_por_millon: 4.00
+  precio_salida_usd_por_millon: 20.00
+
+correo:
+  # true: guarda el correo como archivo .eml en reportes/ en lugar de enviarlo
+  modo_simulacion: true
+  remitente: "reportes@planta.example.com"
+  destinatarios:
+    - "jefe.planta@planta.example.com"
+    - "mejora.continua@planta.example.com"
+  asunto: "Reporte diario de producción - {fecha}"

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reporte diario de producción {{ fecha }}</title>
+<style>
+  @page { size: a4 portrait; margin: 1.2cm 1.3cm 1.3cm 1.3cm;
+          @frame pie { -pdf-frame-content: pie; bottom: 0.5cm; margin-left: 1.3cm; margin-right: 1.3cm; height: 0.6cm; } }
+  body { font-family: Helvetica; font-size: 8.5pt; color: #222222; }
+  h1 { font-size: 15pt; color: #1f4e79; margin: 0; padding: 0; }
+  h2 { font-size: 10.5pt; color: #1f4e79; margin: 9px 0 3px 0; padding: 0 0 2px 0; border-bottom: 1px solid #c9d6e3; -pdf-keep-with-next: true; }
+  .sub { color: #666666; font-size: 8pt; }
+  .aviso { background-color: #fde2e0; color: #8e2a20; border: 1px solid #e6a7a0; padding: 4px 6px; margin-top: 6px; }
+  .nota { color: #666666; font-size: 7.5pt; }
+  table.kpi { width: 100%; margin-top: 6px; }
+  table.kpi td { border: 1px solid #d5dde6; padding: 4px 5px 3px 5px; vertical-align: top; }
+  .kpi-nombre { color: #555555; font-size: 7.5pt; }
+  .kpi-valor { font-size: 13pt; font-weight: bold; color: #1f4e79; }
+  .kpi-valor-malo { font-size: 13pt; font-weight: bold; color: #c0392b; }
+  .delta { font-size: 7.5pt; color: #555555; }
+  .delta-malo { font-size: 7.5pt; color: #c0392b; }
+  table.datos { width: 100%; }
+  table.datos th { background-color: #1f4e79; color: #ffffff; padding: 3px 4px 2px 4px; text-align: left; font-size: 7.5pt; }
+  table.datos td { border-bottom: 1px solid #e3e8ee; padding: 2px 4px 1px 4px; font-size: 7.5pt; }
+  td.num, th.num { text-align: right; }
+  .malo { color: #c0392b; font-weight: bold; }
+  .fuente { background-color: #eef3f8; border-left: 3px solid #1f4e79; padding: 3px 6px; font-size: 7.5pt; color: #333333; margin-top: 4px; }
+  ul { margin: 2px 0 0 0; padding-left: 14px; }
+  li { margin-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<table style="width:100%"><tr>
+  <td style="width:68%"><h1>Reporte diario de producción</h1>
+    <span class="sub">{{ planta }}</span></td>
+  <td style="width:32%; text-align:right"><b style="font-size:11pt">{{ fecha_larga }}</b><br>
+    <span class="sub">Generado: {{ generado }}</span></td>
+</tr></table>
+
+{% for aviso in avisos %}<div class="aviso"><b>Atención:</b> {{ aviso }}</div>{% endfor %}
+
+<table class="kpi"><tr>
+{% for t in tarjetas %}
+  <td style="width:16.6%">
+    <span class="kpi-nombre">{{ t.nombre }}</span><br>
+    <span class="{{ 'kpi-valor-malo' if t.malo else 'kpi-valor' }}">{{ t.valor }}</span><br>
+    <span class="{{ 'delta-malo' if t.delta_malo else 'delta' }}">{{ t.delta }}</span>
+  </td>
+{% endfor %}
+</tr></table>
+<div class="nota">Variación frente al promedio de los {{ dias_comparacion }} días anteriores ({{ texto_historial }}). {{ texto_esperada }}Metas de merma (supuestos): {{ texto_metas }}.</div>
+
+<h2>Observaciones del día</h2>
+<ul>{% for o in observaciones %}<li>{{ o }}</li>{% endfor %}</ul>
+<b>Acciones sugeridas</b>
+<ul>{% for a in acciones %}<li>{{ a }}</li>{% endfor %}</ul>
+<div class="fuente">{{ etiqueta_fuente }}</div>
+
+{% if graficos %}
+<h2>Merma por proceso, línea y turno</h2>
+<table style="width:100%"><tr>
+  {% if graficos.merma_proceso %}<td style="width:50%"><img src="{{ graficos.merma_proceso }}" width="255"></td>{% endif %}
+  {% if graficos.desvio_linea_turno %}<td style="width:50%"><img src="{{ graficos.desvio_linea_turno }}" width="255"></td>{% endif %}
+</tr></table>
+{% endif %}
+
+{% if procesos %}
+<table class="datos">
+  <tr><th>Proceso</th><th class="num">Lotes</th><th class="num">Kg recibidos</th><th class="num">Merma</th>
+      <th class="num">Meta</th><th class="num">vs meta (pp)</th><th class="num">Promedio 7 días</th><th class="num">vs 7 días (pp)</th></tr>
+  {% for p in procesos %}
+  <tr><td>{{ p.proceso }}</td><td class="num">{{ p.lotes }}</td><td class="num">{{ p.kg }}</td>
+      <td class="num {{ 'malo' if p.malo }}">{{ p.merma }}</td><td class="num">{{ p.meta }}</td>
+      <td class="num {{ 'malo' if p.malo }}">{{ p.vs_meta }}</td><td class="num">{{ p.promedio }}</td><td class="num">{{ p.vs_7 }}</td></tr>
+  {% endfor %}
+</table>
+{% endif %}
+
+{% if graficos.top_causas %}
+<table style="width:100%; margin-top:4px"><tr>
+  <td style="width:58%"><img src="{{ graficos.top_causas }}" width="290"></td>
+  <td style="width:42%; vertical-align:middle" class="nota">Las causas son las que registra el operador en cada lote.
+    Sirven para priorizar qué revisar, no son causas raíz confirmadas.</td>
+</tr></table>
+{% endif %}
+
+<h2>Lotes fuera de meta ({{ total_fuera }})</h2>
+{% if lotes_fuera %}
+<table class="datos">
+  <tr><th>Lote</th><th>Proceso</th><th>Línea</th><th>Turno</th><th class="num">Merma</th><th class="num">Meta</th><th class="num">Exceso (pp)</th></tr>
+  {% for l in lotes_fuera %}
+  <tr><td>{{ l.lote_id }}</td><td>{{ l.proceso }}</td><td>{{ l.linea }}</td><td>{{ l.turno }}</td>
+      <td class="num malo">{{ l.merma }}</td><td class="num">{{ l.meta }}</td><td class="num malo">{{ l.exceso }}</td></tr>
+  {% endfor %}
+</table>
+{% if lotes_no_listados %}<div class="nota">Y {{ lotes_no_listados }} lotes más (ver el log o el histórico).</div>{% endif %}
+{% else %}
+<div>Ningún lote superó la meta de merma de su proceso.</div>
+{% endif %}
+
+<h2>Calidad de datos</h2>
+<div>Filas recibidas: <b>{{ calidad.filas_recibidas }}</b> · válidas: <b>{{ calidad.filas_validas }}</b> ·
+  en revisión: <b class="{{ 'malo' if calidad.filas_en_revision }}">{{ calidad.filas_en_revision }}</b> ·
+  duplicadas eliminadas: <b>{{ calidad.duplicados_eliminados }}</b> ·
+  correcciones automáticas: <b>{{ calidad.correcciones_automaticas }}</b> ·
+  utilizable: <b>{{ calidad.porcentaje_utilizable }}</b></div>
+<div class="nota">Archivos procesados: {{ archivos }}.</div>
+{% if reglas %}
+<table class="datos" style="margin-top:3px">
+  <tr><th>Regla</th><th>Descripción</th><th>Acción</th><th class="num">Casos</th></tr>
+  {% for r in reglas %}<tr><td>{{ r.regla }}</td><td>{{ r.descripcion }}</td><td>{{ r.accion }}</td><td class="num">{{ r.cantidad }}</td></tr>{% endfor %}
+</table>
+{% endif %}
+{% if revision %}
+<div style="margin-top:4px"><b>Filas en revisión</b> (no entran en los indicadores):</div>
+<table class="datos">
+  <tr><th>Archivo</th><th class="num">Fila</th><th>Lote</th><th>Motivo</th></tr>
+  {% for r in revision %}<tr><td>{{ r.archivo }}</td><td class="num">{{ r.fila }}</td><td>{{ r.lote }}</td><td>{{ r.motivo }}</td></tr>{% endfor %}
+</table>
+{% endif %}
+
+<div id="pie" class="nota">Datos sintéticos generados para un ejercicio de portafolio. Página <pdf:pagenumber> de <pdf:pagecount></div>
+</body>
+</html>

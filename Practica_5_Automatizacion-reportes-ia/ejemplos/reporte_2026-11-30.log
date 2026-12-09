@@ -1,0 +1,13 @@
+2026-12-08 22:17:05 | INFO    | ===== Reporte del 2026-11-30 =====
+2026-12-08 22:17:05 | INFO    | Leído produccion_2026-11-30_manana.xlsx: 17 filas.
+2026-12-08 22:17:05 | INFO    | Leído produccion_2026-11-30_tarde.xlsx: 15 filas.
+2026-12-08 22:17:05 | INFO    | Leído produccion_2026-11-30_noche.xlsx: 12 filas.
+2026-12-08 22:17:05 | INFO    | Validación: 44 filas recibidas, 42 válidas, 1 en revisión, 1 duplicadas, 5 correcciones.
+2026-12-08 22:17:05 | WARNING | En revisión: produccion_2026-11-30_tarde.xlsx fila 6 (lote LT-261130T05): Peso procesado mayor al recibido
+2026-12-08 22:17:05 | INFO    | Indicadores: 42 lotes, 52869.5 kg recibidos, merma 33.9 %, 10 lotes fuera de meta.
+2026-12-08 22:17:06 | INFO    | Observaciones con respaldo automático (IA desactivada en config.yaml (modo sin costo)). Si se usara IA, la entrada sería de unos 2098 tokens (estimado).
+2026-12-08 22:17:06 | INFO    | Observaciones redactadas por: respaldo automático.
+2026-12-08 22:17:06 | INFO    | PDF generado: reporte_produccion_2026-11-30.pdf
+2026-12-08 22:17:06 | INFO    | Modo simulación: el correo para jefe.planta@planta.example.com, mejora.continua@planta.example.com se guardó en correo_2026-11-30.eml (no se envió).
+2026-12-08 22:17:06 | INFO    | Se movieron 3 archivos a procesados/.
+2026-12-08 22:17:06 | INFO    | Terminado en 1.0 segundos.
