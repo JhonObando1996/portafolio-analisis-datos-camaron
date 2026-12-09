@@ -1,0 +1,51 @@
+# PostgreSQL 16 + pgAdmin para el proyecto de análisis de producción.
+# Uso: docker compose up -d
+# Las variables (${...}) se leen del archivo .env (copiar desde .env.example).
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: planta_camaron_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-planta_camaron}
+      POSTGRES_USER: ${POSTGRES_USER:-analista}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD en .env}
+      TZ: America/Guayaquil
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      # Volumen persistente: los datos sobreviven a "docker compose down".
+      - pg_datos:/var/lib/postgresql/data
+      # Scripts que PostgreSQL ejecuta solo la PRIMERA vez (volumen vacío),
+      # en orden alfabético: primero el esquema y luego las vistas.
+      - ./sql/01_esquema.sql:/docker-entrypoint-initdb.d/01_esquema.sql:ro
+      - ./sql/02_vistas.sql:/docker-entrypoint-initdb.d/02_vistas.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: planta_camaron_pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@ejemplo.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:?Define PGADMIN_PASSWORD en .env}
+      # Se entra con PGADMIN_EMAIL / PGADMIN_PASSWORD. servers.json se importa
+      # para ese usuario solo la primera vez (volumen pgadmin_datos vacío).
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+    volumes:
+      - pgadmin_datos:/var/lib/pgadmin
+      # Registra el servidor automáticamente en pgAdmin.
+      - ./pgadmin/servers.json:/pgadmin4/servers.json:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pg_datos:
+  pgadmin_datos:

@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Planta camarón",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "planta_camaron",
+      "Username": "analista",
+      "SSLMode": "prefer"
+    }
+  }
+}

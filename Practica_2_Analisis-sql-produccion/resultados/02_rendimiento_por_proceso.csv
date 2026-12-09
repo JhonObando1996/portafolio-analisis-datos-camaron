@@ -1,0 +1,4 @@
+﻿proceso;lotes;kg_recibidos;kg_procesados;kg_merma;pct_rendimiento;pct_merma;desv_est_pct_merma;pct_merma_min;pct_merma_max
+Entero;333;397153,03;381189,85;15963,18;95,98;4,02;0,77;1,8;6,76
+Cola;413;494822,44;321047,14;173775,3;64,88;35,12;2,94;27,12;43,44
+Pelado;351;423697,42;233253,19;190444,23;55,05;44,95;2,89;36,89;54,27

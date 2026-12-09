@@ -1,0 +1,10 @@
+﻿proceso;turno;lotes;kg_recibidos;pct_rendimiento;pct_merma;diferencia_pp_vs_turnos
+Cola;Noche;126;147928,64;64,82;35,18;0,06
+Cola;Tarde;139;166991,9;64,83;35,17;0,05
+Cola;Mañana;148;179901,9;64,98;35,02;-0,11
+Entero;Tarde;111;132108,59;95,88;4,12;0,1
+Entero;Noche;122;145074,77;96,03;3,97;-0,05
+Entero;Mañana;100;119969,67;96,03;3,97;-0,05
+Pelado;Noche;127;152852,89;54,81;45,19;0,26
+Pelado;Mañana;114;138920,68;55,14;44,86;-0,07
+Pelado;Tarde;110;131923,85;55,25;44,75;-0,18
