@@ -1,0 +1,8 @@
+﻿causa_merma;lotes;kg_merma;pct;pct_acumulado;vital
+Deshidratación;431;154892,14;39,153;39,153;True
+Cabeza rota;411;150199,12;37,967;77,12;True
+Tamaño fuera de rango;57;22866,17;5,78;82,9;True
+Mancha negra;67;21809,82;5,513;88,413;False
+Error de clasificación;62;20913,9;5,287;93,699;False
+Caparazón blando;44;15200,07;3,842;97,542;False
+SIN DATO;25;9725,75;2,458;100,0;False

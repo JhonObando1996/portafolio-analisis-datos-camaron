@@ -1,0 +1,4 @@
+﻿proceso;lotes;LES_pct_merma;promedio_pct;sigma_dentro;sigma_global;Cpk;Ppk;lotes_fuera_espec;pct_fuera_observado;pct_fuera_esperado_normal;promedio_necesario_cpk_133;interpretacion
+Entero;333;6,0;4,023;0,75;0,77;0,879;0,856;3;0,901;0,511;3,008;No capaz: el promedio está demasiado cerca del límite para la variación que tiene.
+Cola;413;38,0;35,116;2,864;2,943;0,336;0,327;70;16,949;16,36;26,572;No capaz: el promedio está demasiado cerca del límite para la variación que tiene.
+Pelado;351;48,0;44,97;2,814;2,891;0,359;0,349;49;13,96;14,733;36,773;No capaz: el promedio está demasiado cerca del límite para la variación que tiene.

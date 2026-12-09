@@ -1,0 +1,864 @@
+﻿lote_id;proceso;linea;turno;motivo;causa_antes;causa_despues;pct_merma_antes;pct_merma_despues
+LT-26000;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;35,34;36,81
+LT-26001;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;45,55;47,0
+LT-26002;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;50,85;52,3
+LT-26003;Pelado;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;41,19;42,64
+LT-26004;Pelado;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Cabeza rota;44,92;50,7
+LT-26005;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,91;47,36
+LT-26007;Entero;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,02;4,41
+LT-26008;Pelado;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;40,2;41,65
+LT-26009;Cola;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;39,23;40,7
+LT-26010;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;32,96;38,84
+LT-26012;Pelado;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;44,9;46,35
+LT-26015;Pelado;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;44,91;46,35
+LT-26016;Pelado;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;43,25;44,69
+LT-26017;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;35,36;36,83
+LT-26018;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,25;4,64
+LT-26020;Pelado;L4;Noche;Causa reasignada;Caparazón blando;Deshidratación;44,62;46,07
+LT-26021;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;33,17;39,06
+LT-26022;Pelado;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;51,9;53,34
+LT-26023;Cola;L1;Tarde;Causa reasignada;Error de clasificación;Deshidratación;34,73;36,2
+LT-26024;Pelado;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;49,64;51,08
+LT-26027;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;2,94;3,33
+LT-26028;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;33,66;35,13
+LT-26029;Pelado;L2;Noche;Causa dominante;Deshidratación;Deshidratación;45,63;47,08
+LT-26030;Pelado;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;49,76;51,2
+LT-26031;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;45,67;51,45
+LT-26032;Entero;L2;Tarde;Causa reasignada;Mancha negra;Cabeza rota;5,11;5,49
+LT-26033;Cola;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;36,92;38,39
+LT-26034;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;5,3;5,69
+LT-26035;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,95;4,34
+LT-26037;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;43,54;49,33
+LT-26038;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;42,7;44,15
+LT-26040;Pelado;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;51,99;53,44
+LT-26041;Pelado;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;47,46;48,9
+LT-26042;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;3,73;4,12
+LT-26044;Cola;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;37,06;38,53
+LT-26045;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;50,9;52,34
+LT-26046;Entero;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Cabeza rota;2,76;4,3
+LT-26047;Cola;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;34,2;40,09
+LT-26049;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;2,42;2,81
+LT-26050;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;38,18;39,65
+LT-26051;Pelado;L2;Noche;Causa reasignada;Error de clasificación;Deshidratación;44,19;45,63
+LT-26053;Entero;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;5,89;6,27
+LT-26054;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;43,94;45,39
+LT-26055;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;33,74;35,21
+LT-26056;Pelado;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,36;46,8
+LT-26057;Entero;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,79;5,18
+LT-26058;Cola;L2;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;33,3;34,77
+LT-26059;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;33,11;34,58
+LT-26060;Entero;L3;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;4,85;5,23
+LT-26061;Pelado;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;46,14;47,58
+LT-26062;Entero;L1;Noche;Causa reasignada;Caparazón blando;Cabeza rota;2,36;2,75
+LT-26063;Entero;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;3,02;3,41
+LT-26064;Cola;L4;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;39,5;40,98
+LT-26066;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;42,71;44,16
+LT-26067;Pelado;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;44,49;45,93
+LT-26068;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;4,01;4,4
+LT-26070;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;2,91;4,45
+LT-26073;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;44,7;46,15
+LT-26075;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;31,31;32,78
+LT-26076;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;46,07;47,52
+LT-26078;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;4,39;5,93
+LT-26079;Cola;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;35,42;36,89
+LT-26080;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;3,92;4,31
+LT-26081;Entero;L3;Noche;L3-Noche;Error de clasificación;Error de clasificación;3,33;4,49
+LT-26084;Cola;L1;Mañana;Causa reasignada;Mancha negra;Deshidratación;34,64;36,11
+LT-26085;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;32,33;33,8
+LT-26086;Cola;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;33,52;34,99
+LT-26087;Pelado;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;45,6;47,05
+LT-26088;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;43,88;49,66
+LT-26089;Cola;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;36,46;37,93
+LT-26090;Entero;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;4,42;4,8
+LT-26091;Pelado;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;47,67;49,11
+LT-26092;Entero;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Cabeza rota;5,14;6,68
+LT-26093;Cola;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;37,99;39,46
+LT-26094;Pelado;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;42,2;43,64
+LT-26095;Cola;L2;Noche;Causa dominante;Deshidratación;Deshidratación;32,29;33,76
+LT-26096;Pelado;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;44,77;46,22
+LT-26097;Cola;L1;Noche;Causa reasignada;Error de clasificación;Deshidratación;33,65;35,12
+LT-26098;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;31,59;33,06
+LT-26100;Entero;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;3,62;4,01
+LT-26104;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;4,16;4,54
+LT-26106;Pelado;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,51;46,96
+LT-26107;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;44,13;45,58
+LT-26108;Cola;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;35,01;36,48
+LT-26109;Cola;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Cabeza rota;35,77;41,66
+LT-26110;Pelado;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;46,31;47,75
+LT-26112;Pelado;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;42,46;43,91
+LT-26113;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;47,58;49,02
+LT-26115;Entero;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;2,74;3,13
+LT-26117;Entero;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;5,01;5,4
+LT-26118;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;32,43;33,9
+LT-26120;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;29,82;31,3
+LT-26121;Cola;L2;Mañana;Causa reasignada;Mancha negra;Cabeza rota;31,22;32,7
+LT-26122;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,84;5,22
+LT-26123;Pelado;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;43,6;45,05
+LT-26124;Entero;L2;Tarde;Causa reasignada;Mancha negra;Deshidratación;3,11;3,5
+LT-26125;Entero;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;4,18;5,72
+LT-26126;Entero;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;3,58;3,97
+LT-26127;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;3,62;5,16
+LT-26128;Cola;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;37,22;38,69
+LT-26129;Cola;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;31,52;32,99
+LT-26130;Cola;L1;Noche;Causa reasignada;Mancha negra;Cabeza rota;32,28;33,76
+LT-26131;Entero;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,12;4,51
+LT-26133;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;38,71;40,19
+LT-26134;Entero;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;3,47;4,62
+LT-26135;Cola;L1;Tarde;Causa reasignada;Mancha negra;Deshidratación;37,81;39,28
+LT-26136;Entero;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,37;3,76
+LT-26137;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Deshidratación;40,48;41,95
+LT-26138;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;31,6;37,49
+LT-26139;Cola;L4;Mañana;Causa reasignada;Mancha negra;Deshidratación;38,99;40,46
+LT-26140;Entero;L3;Noche;L3-Noche;Error de clasificación;Error de clasificación;3,48;4,63
+LT-26141;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;5,61;6,0
+LT-26142;Pelado;L1;Noche;Causa dominante;Deshidratación;Deshidratación;46,77;48,22
+LT-26143;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;3,19;3,57
+LT-26144;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;33,43;34,9
+LT-26145;Cola;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;37,34;38,81
+LT-26147;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;34,79;36,26
+LT-26148;Pelado;L2;Tarde;Causa reasignada;Error de clasificación;Deshidratación;45,13;46,58
+LT-26149;Pelado;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;47,27;51,61
+LT-26150;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;4,11;4,49
+LT-26151;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;31,12;32,59
+LT-26152;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;3,35;4,89
+LT-26153;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;35,71;37,18
+LT-26154;Cola;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;38,65;40,12
+LT-26155;Entero;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Cabeza rota;5,29;6,83
+LT-26156;Cola;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;37,34;38,81
+LT-26158;Entero;L2;Noche;Causa dominante;Deshidratación;Deshidratación;4,6;4,98
+LT-26159;Cola;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;33,0;34,47
+LT-26160;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;44,54;45,99
+LT-26161;Entero;L3;Noche;L3-Noche;SIN DATO;SIN DATO;3,34;4,5
+LT-26162;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;3,0;4,54
+LT-26163;Entero;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;4,27;4,65
+LT-26165;Entero;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;4,55;4,93
+LT-26167;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;4,19;4,58
+LT-26168;Entero;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;4,45;4,83
+LT-26169;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;34,87;36,34
+LT-26170;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,33;4,72
+LT-26171;Cola;L1;Noche;Causa reasignada;Mancha negra;Cabeza rota;32,82;34,29
+LT-26172;Cola;L2;Noche;Causa reasignada;Caparazón blando;Deshidratación;36,11;37,58
+LT-26173;Pelado;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;47,01;48,45
+LT-26174;Entero;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;3,46;3,85
+LT-26175;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,16;46,6
+LT-26176;Cola;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;33,13;34,6
+LT-26179;Pelado;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;48,8;50,24
+LT-26180;Entero;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;4,85;5,24
+LT-26181;Pelado;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;46,61;50,95
+LT-26182;Cola;L3;Tarde;Causa reasignada;Caparazón blando;Deshidratación;40,92;42,39
+LT-26183;Cola;L4;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;34,43;35,9
+LT-26184;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;54,1;55,54
+LT-26185;Cola;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;34,32;40,2
+LT-26186;Pelado;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;45,77;47,21
+LT-26187;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;33,81;35,28
+LT-26191;Cola;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;40,33;46,22
+LT-26193;Entero;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;4,22;4,6
+LT-26194;Entero;L2;Noche;Causa dominante;Deshidratación;Deshidratación;3,27;3,66
+LT-26195;Cola;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;36,26;37,73
+LT-26202;Pelado;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;42,91;44,35
+LT-26203;Cola;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;34,85;36,32
+LT-26204;Entero;L2;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,44;4,82
+LT-26206;Cola;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;37,03;38,5
+LT-26207;Entero;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,48;3,87
+LT-26208;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;36,02;37,49
+LT-26209;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;42,37;43,82
+LT-26210;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;3,5;3,89
+LT-26211;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;3,27;4,81
+LT-26213;Cola;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;38,19;39,66
+LT-26214;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;4,55;6,09
+LT-26215;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;47,93;49,38
+LT-26217;Cola;L2;Tarde;Causa reasignada;Mancha negra;Cabeza rota;37,33;38,8
+LT-26218;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;29,72;35,6
+LT-26219;Entero;L1;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,69;5,07
+LT-26220;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;4,14;4,53
+LT-26221;Cola;L1;Noche;Causa reasignada;Error de clasificación;Deshidratación;36,88;38,35
+LT-26222;Entero;L2;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,3;4,69
+LT-26227;Entero;L2;Tarde;Causa reasignada;Mancha negra;Deshidratación;4,55;4,94
+LT-26228;Pelado;L3;Tarde;Causa reasignada;Error de clasificación;Deshidratación;40,9;42,34
+LT-26230;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;32,83;38,72
+LT-26231;Cola;L3;Tarde;Causa reasignada;Caparazón blando;Deshidratación;33,93;35,4
+LT-26232;Cola;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;30,91;32,39
+LT-26233;Cola;L3;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;30,73;32,21
+LT-26234;Pelado;L4;Noche;Causa reasignada;Mancha negra;Deshidratación;42,53;43,98
+LT-26235;Cola;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;35,26;36,73
+LT-26236;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;41,46;42,9
+LT-26237;Pelado;L2;Tarde;Causa reasignada;Mancha negra;Deshidratación;44,65;46,1
+LT-26239;Cola;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;31,09;32,57
+LT-26240;Entero;L4;Noche;Causa reasignada;Caparazón blando;Deshidratación;3,84;4,22
+LT-26241;Pelado;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;48,07;49,52
+LT-26242;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;33,74;35,22
+LT-26243;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;33,28;34,75
+LT-26244;Entero;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,93;5,32
+LT-26246;Cola;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Deshidratación;38,31;44,2
+LT-26247;Cola;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;36,29;37,76
+LT-26249;Pelado;L4;Noche;Causa reasignada;Mancha negra;Deshidratación;46,44;47,88
+LT-26251;Entero;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;4,82;5,2
+LT-26252;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;43,35;44,8
+LT-26253;Pelado;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;45,12;46,57
+LT-26254;Entero;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;3,95;4,34
+LT-26255;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;37,11;38,58
+LT-26256;Pelado;L3;Mañana;Causa reasignada;Mancha negra;Cabeza rota;41,92;43,37
+LT-26257;Pelado;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;48,05;49,5
+LT-26258;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;36,4;37,87
+LT-26259;Cola;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;31,05;32,52
+LT-26260;Pelado;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;48,63;50,07
+LT-26261;Pelado;L2;Noche;Causa dominante;Deshidratación;Deshidratación;51,7;53,15
+LT-26262;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;48,01;49,45
+LT-26264;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,07;4,45
+LT-26266;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;39,47;40,91
+LT-26268;Entero;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;3,53;3,91
+LT-26269;Entero;L4;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,27;3,65
+LT-26270;Pelado;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;44,81;46,26
+LT-26271;Entero;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,49;4,88
+LT-26272;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;40,64;42,09
+LT-26274;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;49,53;50,97
+LT-26275;Pelado;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;41,77;43,22
+LT-26277;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;33,55;35,02
+LT-26280;Cola;L3;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;37,22;38,7
+LT-26281;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;37,73;39,2
+LT-26282;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;41,55;42,99
+LT-26283;Cola;L1;Tarde;Causa reasignada;Mancha negra;Deshidratación;38,34;39,81
+LT-26285;Cola;L1;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;35,78;37,25
+LT-26286;Cola;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;35,77;37,25
+LT-26287;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,39;4,77
+LT-26288;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,27;4,65
+LT-26289;Cola;L2;Mañana;Causa reasignada;Mancha negra;Deshidratación;32,47;33,94
+LT-26290;Cola;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;30,95;36,84
+LT-26291;Pelado;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Cabeza rota;47,62;53,4
+LT-26292;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,15;4,53
+LT-26293;Entero;L1;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,92;5,3
+LT-26294;Pelado;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Cabeza rota;44,87;50,65
+LT-26295;Pelado;L3;Noche;L3-Noche;Mancha negra;Mancha negra;40,78;45,12
+LT-26296;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;4,77;5,16
+LT-26298;Entero;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;4,27;4,66
+LT-26300;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;39,93;41,4
+LT-26301;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,3;3,68
+LT-26302;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;3,73;5,27
+LT-26303;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Deshidratación;35,32;36,79
+LT-26304;Pelado;L3;Tarde;Causa reasignada;Mancha negra;Cabeza rota;41,72;43,17
+LT-26306;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;39,84;41,31
+LT-26307;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;3,61;3,99
+LT-26308;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,32;4,7
+LT-26309;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;1,8;3,34
+LT-26310;Pelado;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;44,88;46,33
+LT-26313;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;48,24;49,69
+LT-26315;Pelado;L3;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;44,47;45,91
+LT-26318;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;31,6;33,08
+LT-26322;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;33,8;35,27
+LT-26323;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;40,23;41,7
+LT-26324;Entero;L4;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,61;5,0
+LT-26325;Entero;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;3,55;3,94
+LT-26326;Entero;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;5,04;5,43
+LT-26329;Pelado;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;40,92;42,37
+LT-26330;Entero;L4;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,86;5,24
+LT-26331;Cola;L2;Tarde;Causa reasignada;Mancha negra;Cabeza rota;33,78;35,25
+LT-26332;Cola;L3;Mañana;Causa reasignada;Mancha negra;Cabeza rota;31,91;33,39
+LT-26333;Pelado;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;44,35;45,79
+LT-26335;Entero;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;3,6;3,99
+LT-26336;Pelado;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;46,66;48,11
+LT-26337;Entero;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,53;3,92
+LT-26338;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;46,86;48,31
+LT-26339;Entero;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;4,35;4,74
+LT-26342;Entero;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,12;4,51
+LT-26343;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;36,65;38,12
+LT-26345;Entero;L2;Mañana;Causa reasignada;Mancha negra;Deshidratación;4,75;5,14
+LT-26346;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;47,93;49,37
+LT-26347;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;54,27;55,71
+LT-26348;Pelado;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;46,55;47,99
+LT-26349;Cola;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;36,45;37,93
+LT-26353;Entero;L1;Mañana;Causa reasignada;Error de clasificación;Deshidratación;3,6;3,98
+LT-26355;Pelado;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;44,48;45,92
+LT-26357;Cola;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;38,26;39,73
+LT-26358;Cola;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;37,59;39,06
+LT-26359;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;34,51;35,99
+LT-26361;Cola;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;38,41;39,88
+LT-26362;Entero;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;4,62;5,0
+LT-26363;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;2,72;3,1
+LT-26364;Pelado;L2;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;44,06;45,51
+LT-26366;Pelado;L4;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;47,34;48,78
+LT-26368;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;35,85;37,32
+LT-26373;Pelado;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;45,06;46,5
+LT-26374;Cola;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;34,9;36,37
+LT-26375;Cola;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;29,34;30,81
+LT-26376;Cola;L1;Mañana;Causa reasignada;Mancha negra;Deshidratación;33,81;35,28
+LT-26378;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;34,16;40,04
+LT-26379;Entero;L2;Noche;Causa reasignada;Caparazón blando;Deshidratación;3,8;4,19
+LT-26380;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;46,46;47,91
+LT-26381;Pelado;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;41,76;43,21
+LT-26382;Pelado;L1;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;40,12;41,56
+LT-26383;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;33,96;35,43
+LT-26384;Entero;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;4,61;6,15
+LT-26385;Pelado;L1;Tarde;Causa reasignada;Error de clasificación;Deshidratación;50,06;51,51
+LT-26386;Cola;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;37,35;38,82
+LT-26387;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;2,83;3,21
+LT-26389;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;45,77;47,21
+LT-26390;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;35,53;41,42
+LT-26391;Pelado;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;46,62;48,06
+LT-26392;Pelado;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;42,25;43,69
+LT-26393;Entero;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;4,05;4,44
+LT-26394;Pelado;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;46,26;47,71
+LT-26395;Cola;L2;Noche;Causa dominante;Deshidratación;Deshidratación;37,48;38,95
+LT-26398;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;36,89;38,33
+LT-26400;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;3,58;3,97
+LT-26402;Entero;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,13;4,52
+LT-26403;Entero;L2;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;3,96;4,34
+LT-26404;Cola;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;28,22;29,69
+LT-26406;Pelado;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;42,22;48,0
+LT-26407;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;36,46;37,93
+LT-26408;Pelado;L4;Mañana;Causa reasignada;Error de clasificación;Deshidratación;41,15;42,6
+LT-26410;Cola;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;34,15;40,04
+LT-26411;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;35,91;37,38
+LT-26412;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;35,37;41,26
+LT-26413;Pelado;L1;Tarde;Causa reasignada;Error de clasificación;Deshidratación;44,23;45,68
+LT-26414;Cola;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;30,39;31,86
+LT-26415;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;2,82;3,2
+LT-26416;Cola;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;33,25;34,72
+LT-26417;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;44,98;46,42
+LT-26419;Cola;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;36,88;38,35
+LT-26421;Pelado;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;42,11;43,55
+LT-26422;Pelado;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;44,17;45,61
+LT-26425;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;40,63;42,11
+LT-26426;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;42,99;44,44
+LT-26427;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;34,78;36,25
+LT-26428;Pelado;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;46,28;47,72
+LT-26429;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;34,93;36,4
+LT-26430;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;33,5;34,97
+LT-26431;Pelado;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;40,35;41,8
+LT-26432;Cola;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;33,47;34,94
+LT-26433;Pelado;L2;Noche;Causa reasignada;Mancha negra;Cabeza rota;41,78;43,22
+LT-26434;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;29,82;31,29
+LT-26436;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;31,86;33,33
+LT-26437;Cola;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;36,75;38,22
+LT-26439;Entero;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,28;3,66
+LT-26440;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;3,79;5,33
+LT-26441;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;29,43;30,9
+LT-26442;Cola;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;33,52;34,99
+LT-26444;Entero;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,66;5,05
+LT-26447;Pelado;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;40,45;41,9
+LT-26448;Pelado;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;41,26;42,7
+LT-26450;Cola;L4;Tarde;Causa reasignada;Mancha negra;Cabeza rota;40,01;41,49
+LT-26451;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;4,39;5,93
+LT-26452;Entero;L4;Tarde;Causa reasignada;Mancha negra;Cabeza rota;3,97;4,35
+LT-26454;Entero;L2;Noche;Causa reasignada;Caparazón blando;Deshidratación;2,38;2,77
+LT-26455;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;35,39;36,86
+LT-26457;Entero;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;3,11;3,5
+LT-26458;Cola;L2;Noche;Causa reasignada;Mancha negra;Cabeza rota;35,2;36,67
+LT-26459;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,35;46,79
+LT-26461;Cola;L4;Noche;Causa reasignada;Error de clasificación;Deshidratación;35,41;36,88
+LT-26462;Entero;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;4,98;5,37
+LT-26463;Cola;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;35,02;36,5
+LT-26464;Cola;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;34,65;36,13
+LT-26465;Pelado;L4;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;48,19;49,64
+LT-26466;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;32,06;33,54
+LT-26468;Entero;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;4,3;5,84
+LT-26469;Cola;L4;Mañana;Causa reasignada;Mancha negra;Cabeza rota;36,14;37,61
+LT-26470;Pelado;L4;Noche;Causa reasignada;Mancha negra;Deshidratación;46,58;48,02
+LT-26471;Cola;L2;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;40,63;42,1
+LT-26473;Pelado;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;40,18;41,63
+LT-26474;Pelado;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;49,21;50,66
+LT-26476;Cola;L4;Mañana;Causa reasignada;Error de clasificación;Deshidratación;35,32;36,79
+LT-26477;Cola;L2;Noche;Causa reasignada;Error de clasificación;Deshidratación;31,16;32,63
+LT-26478;Cola;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;36,58;38,05
+LT-26480;Entero;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,08;4,47
+LT-26482;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;50,78;52,22
+LT-26483;Pelado;L3;Tarde;Causa reasignada;Caparazón blando;Deshidratación;50,95;52,39
+LT-26484;Pelado;L1;Noche;Causa dominante;Deshidratación;Deshidratación;45,14;46,59
+LT-26485;Pelado;L3;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;45,19;46,64
+LT-26487;Pelado;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;48,32;49,76
+LT-26488;Cola;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;34,01;35,48
+LT-26489;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;33,74;35,21
+LT-26491;Cola;L4;Noche;Causa reasignada;Error de clasificación;Deshidratación;33,39;34,86
+LT-26493;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;2,74;3,12
+LT-26494;Cola;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;37,11;38,58
+LT-26495;Cola;L2;Tarde;Causa reasignada;Mancha negra;Deshidratación;40,82;42,29
+LT-26496;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Cabeza rota;4,58;6,12
+LT-26502;Pelado;L1;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;47,32;48,76
+LT-26503;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;45,31;46,75
+LT-26506;Entero;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;2,89;3,28
+LT-26508;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;51,19;52,64
+LT-26509;Entero;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;5,09;6,63
+LT-26510;Entero;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;2,48;2,87
+LT-26511;Cola;L4;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;39,26;40,74
+LT-26512;Cola;L2;Noche;Causa reasignada;Error de clasificación;Deshidratación;37,81;39,28
+LT-26513;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;40,36;41,81
+LT-26514;Pelado;L2;Noche;Causa dominante;Deshidratación;Deshidratación;44,09;45,54
+LT-26515;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;4,88;5,26
+LT-26516;Entero;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,44;4,83
+LT-26517;Pelado;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;41,07;42,52
+LT-26520;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;34,33;35,8
+LT-26522;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,06;46,5
+LT-26524;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;37,67;39,14
+LT-26526;Cola;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;38,93;40,4
+LT-26527;Cola;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;37,62;39,09
+LT-26529;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;47,2;48,64
+LT-26530;Pelado;L2;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;45,8;47,24
+LT-26532;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;3,81;5,35
+LT-26535;Cola;L2;Tarde;Causa reasignada;Mancha negra;Deshidratación;34,15;35,63
+LT-26536;Cola;L1;Noche;Causa reasignada;Caparazón blando;Cabeza rota;35,72;37,2
+LT-26537;Cola;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;39,32;40,79
+LT-26538;Entero;L2;Noche;Causa dominante;Deshidratación;Deshidratación;3,97;4,35
+LT-26539;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;38,01;43,9
+LT-26541;Pelado;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;44,31;48,64
+LT-26542;Pelado;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;46,78;48,23
+LT-26543;Pelado;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;44,27;45,72
+LT-26544;Cola;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;38,97;40,44
+LT-26545;Cola;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;36,91;38,38
+LT-26547;Pelado;L1;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;45,48;46,93
+LT-26548;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;39,94;41,42
+LT-26549;Pelado;L4;Mañana;Causa reasignada;Mancha negra;Deshidratación;44,46;45,9
+LT-26550;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;4,36;5,9
+LT-26551;Pelado;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;46,64;48,08
+LT-26552;Entero;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;3,17;3,56
+LT-26553;Entero;L2;Noche;Causa reasignada;Mancha negra;Cabeza rota;4,41;4,79
+LT-26554;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;30,82;32,29
+LT-26556;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;4,86;5,25
+LT-26557;Entero;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,29;4,67
+LT-26561;Cola;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;35,04;36,51
+LT-26563;Entero;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;3,42;3,8
+LT-26564;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;4,03;4,42
+LT-26565;Pelado;L1;Tarde;Causa reasignada;Mancha negra;Deshidratación;44,06;45,51
+LT-26566;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;40,24;41,69
+LT-26567;Cola;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;32,24;33,71
+LT-26568;Pelado;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;49,7;51,15
+LT-26569;Entero;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;4,31;4,69
+LT-26572;Entero;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Deshidratación;3,91;5,45
+LT-26573;Pelado;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;49,68;51,13
+LT-26574;Cola;L1;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;34,44;35,91
+LT-26576;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;36,06;37,53
+LT-26577;Cola;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;36,41;37,89
+LT-26578;Entero;L3;Noche;L3-Noche;Mancha negra;Mancha negra;2,93;4,09
+LT-26581;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;4,69;5,07
+LT-26584;Entero;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;4,28;4,67
+LT-26586;Cola;L4;Mañana;Causa reasignada;Mancha negra;Deshidratación;36,21;37,69
+LT-26588;Entero;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,48;3,87
+LT-26589;Cola;L4;Noche;Causa reasignada;Mancha negra;Cabeza rota;39,82;41,29
+LT-26592;Pelado;L1;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;46,71;48,15
+LT-26594;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;41,45;42,89
+LT-26595;Entero;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;4,83;5,21
+LT-26596;Entero;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;2,64;3,02
+LT-26597;Cola;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;37,78;39,25
+LT-26600;Cola;L1;Tarde;Causa reasignada;Caparazón blando;Deshidratación;36,23;37,7
+LT-26601;Cola;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;36,74;38,21
+LT-26603;Pelado;L1;Noche;Causa reasignada;Mancha negra;Cabeza rota;47,15;48,6
+LT-26605;Entero;L2;Noche;Causa dominante;Deshidratación;Deshidratación;3,0;3,38
+LT-26606;Cola;L3;Tarde;Causa reasignada;Mancha negra;Cabeza rota;34,49;35,96
+LT-26607;Cola;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;39,14;45,03
+LT-26608;Entero;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;5,34;5,73
+LT-26610;Pelado;L1;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;41,43;42,87
+LT-26611;Pelado;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;46,47;47,92
+LT-26613;Cola;L4;Noche;Causa reasignada;Mancha negra;Deshidratación;37,18;38,65
+LT-26614;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,63;5,01
+LT-26616;Cola;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;34,78;36,25
+LT-26617;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;33,17;34,65
+LT-26619;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,27;4,66
+LT-26621;Entero;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;4,45;4,83
+LT-26622;Pelado;L2;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;40,99;42,43
+LT-26623;Cola;L3;Tarde;Causa reasignada;Mancha negra;Cabeza rota;36,93;38,41
+LT-26624;Entero;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Deshidratación;5,64;7,18
+LT-26625;Pelado;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;45,24;46,68
+LT-26626;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;34,81;36,29
+LT-26627;Cola;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;35,93;37,4
+LT-26629;Entero;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;3,18;3,57
+LT-26631;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;32,6;34,07
+LT-26632;Entero;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;3,56;3,95
+LT-26634;Entero;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;5,08;5,46
+LT-26635;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;5,44;6,98
+LT-26636;Entero;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;4,36;5,9
+LT-26637;Cola;L4;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;33,87;35,34
+LT-26638;Entero;L4;Noche;Causa dominante;Deshidratación;Deshidratación;5,99;6,38
+LT-26639;Entero;L1;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;3,66;4,04
+LT-26640;Pelado;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;43,29;44,73
+LT-26642;Cola;L4;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;39,19;40,66
+LT-26643;Entero;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;4,77;5,16
+LT-26645;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;2,89;3,27
+LT-26646;Cola;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;39,37;45,26
+LT-26647;Entero;L1;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;4,06;4,44
+LT-26648;Pelado;L1;Noche;Causa dominante;Deshidratación;Deshidratación;47,42;48,86
+LT-26649;Pelado;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;40,06;41,5
+LT-26653;Cola;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;36,94;42,82
+LT-26654;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,39;3,77
+LT-26656;Pelado;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;43,61;49,39
+LT-26657;Pelado;L1;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;39,44;40,89
+LT-26659;Pelado;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;48,57;54,36
+LT-26661;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;36,04;37,52
+LT-26662;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;34,2;35,68
+LT-26663;Pelado;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;45,99;47,43
+LT-26665;Pelado;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;42,35;43,8
+LT-26666;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,84;5,23
+LT-26668;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;41,07;42,54
+LT-26670;Pelado;L2;Mañana;Causa reasignada;Mancha negra;Cabeza rota;42,22;43,67
+LT-26671;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;38,68;44,57
+LT-26673;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;37,18;38,65
+LT-26674;Entero;L1;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,95;5,34
+LT-26675;Cola;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;33,04;34,51
+LT-26676;Entero;L3;Noche;L3-Noche;Error de clasificación;Error de clasificación;3,9;5,05
+LT-26677;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,86;4,25
+LT-26678;Pelado;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;41,13;42,57
+LT-26679;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;34,21;35,68
+LT-26682;Cola;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;30,96;32,43
+LT-26684;Pelado;L3;Noche;L3-Noche;Mancha negra;Mancha negra;49,99;54,33
+LT-26685;Pelado;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;44,73;46,17
+LT-26686;Cola;L2;Mañana;Causa reasignada;Mancha negra;Deshidratación;33,06;34,53
+LT-26687;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;34,18;35,65
+LT-26688;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;30,57;36,45
+LT-26690;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;33,82;35,29
+LT-26694;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;35,77;37,24
+LT-26695;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;37,56;39,03
+LT-26696;Entero;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,58;4,96
+LT-26697;Entero;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,5;4,88
+LT-26698;Pelado;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;46,04;47,49
+LT-26699;Cola;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;34,3;35,77
+LT-26700;Entero;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;5,53;5,92
+LT-26701;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;32,28;33,75
+LT-26702;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;45,01;50,8
+LT-26703;Entero;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;4,01;4,4
+LT-26705;Pelado;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;43,71;45,16
+LT-26706;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;35,94;37,42
+LT-26707;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;34,49;35,96
+LT-26710;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;31,7;33,17
+LT-26711;Pelado;L1;Noche;Causa dominante;Deshidratación;Deshidratación;39,8;41,24
+LT-26713;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,39;4,78
+LT-26720;Cola;L2;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;36,83;38,3
+LT-26721;Cola;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;32,94;34,41
+LT-26722;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;4,06;4,45
+LT-26723;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;43,1;44,55
+LT-26724;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;36,68;38,16
+LT-26725;Pelado;L2;Mañana;Causa reasignada;Mancha negra;Cabeza rota;45,41;46,86
+LT-26726;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;33,65;35,13
+LT-26727;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;31,85;33,32
+LT-26728;Entero;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,21;4,6
+LT-26729;Entero;L2;Tarde;Causa reasignada;Error de clasificación;Deshidratación;3,03;3,42
+LT-26732;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;39,05;40,52
+LT-26733;Pelado;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;47,16;48,6
+LT-26734;Pelado;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;44,74;46,19
+LT-26735;Pelado;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Cabeza rota;39,18;44,97
+LT-26736;Entero;L4;Noche;Causa reasignada;Caparazón blando;Deshidratación;2,94;3,33
+LT-26738;Pelado;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;42,63;44,08
+LT-26739;Cola;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;32,9;34,37
+LT-26740;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;3,87;4,25
+LT-26741;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;41,81;43,26
+LT-26742;Cola;L4;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;31,32;32,79
+LT-26743;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;34,85;36,32
+LT-26744;Pelado;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;42,33;43,77
+LT-26745;Cola;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;32,78;34,25
+LT-26746;Cola;L1;Noche;Causa dominante;Deshidratación;Deshidratación;32,66;34,13
+LT-26748;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;34,3;35,77
+LT-26749;Entero;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;3,86;4,24
+LT-26751;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;44,57;46,02
+LT-26752;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;3,78;4,16
+LT-26754;Pelado;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;47,0;48,45
+LT-26756;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;35,24;36,71
+LT-26760;Cola;L4;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;36,33;37,81
+LT-26762;Cola;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;35,84;40,26
+LT-26763;Entero;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;4,04;4,42
+LT-26764;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;37,09;42,98
+LT-26767;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,92;4,3
+LT-26768;Entero;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;5,11;5,49
+LT-26769;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;35,69;37,16
+LT-26770;Entero;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;4,51;6,05
+LT-26771;Pelado;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;45,85;47,29
+LT-26772;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;35,74;37,21
+LT-26773;Pelado;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;42,79;44,24
+LT-26774;Pelado;L4;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;47,1;48,55
+LT-26775;Entero;L2;Mañana;Causa reasignada;Error de clasificación;Deshidratación;6,28;6,66
+LT-26778;Cola;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;33,66;35,13
+LT-26780;Cola;L4;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;39,63;41,1
+LT-26781;Entero;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;3,46;3,85
+LT-26782;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;33,58;35,05
+LT-26783;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;40,24;46,02
+LT-26785;Entero;L3;Noche;L3-Noche;Caparazón blando;Caparazón blando;2,63;3,79
+LT-26786;Pelado;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;46,9;48,34
+LT-26788;Pelado;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;43,9;49,68
+LT-26790;Pelado;L3;Noche;L3-Noche;Mancha negra;Mancha negra;47,7;52,04
+LT-26792;Entero;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;5,04;5,42
+LT-26793;Entero;L2;Noche;Causa dominante;Deshidratación;Deshidratación;3,77;4,16
+LT-26794;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;43,1;44,55
+LT-26795;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,86;4,24
+LT-26797;Pelado;L2;Mañana;Causa reasignada;Mancha negra;Cabeza rota;44,32;45,76
+LT-26798;Cola;L1;Noche;Causa reasignada;Mancha negra;Cabeza rota;33,51;34,98
+LT-26799;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;34,4;35,87
+LT-26800;Cola;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;31,18;32,66
+LT-26801;Entero;L4;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;4,32;4,7
+LT-26802;Pelado;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;39,64;45,42
+LT-26803;Cola;L4;Noche;Causa reasignada;Caparazón blando;Cabeza rota;33,67;35,14
+LT-26804;Entero;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;4,61;4,99
+LT-26805;Entero;L3;Noche;L3-Noche;Mancha negra;Mancha negra;4,24;5,4
+LT-26806;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;46,77;48,22
+LT-26808;Pelado;L4;Noche;Causa reasignada;Caparazón blando;Cabeza rota;48,51;49,95
+LT-26810;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;46,34;47,78
+LT-26811;Pelado;L1;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;47,78;49,23
+LT-26812;Pelado;L4;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;47,25;48,7
+LT-26813;Pelado;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;43,68;49,46
+LT-26814;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;2,92;3,31
+LT-26815;Pelado;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;46,26;52,04
+LT-26816;Cola;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;36,64;38,11
+LT-26817;Cola;L1;Tarde;Causa reasignada;Caparazón blando;Deshidratación;38,27;39,74
+LT-26818;Pelado;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;42,19;43,64
+LT-26819;Pelado;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;42,28;43,73
+LT-26820;Pelado;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;46,38;47,83
+LT-26822;Cola;L2;Mañana;Causa reasignada;Mancha negra;Deshidratación;29,34;30,81
+LT-26825;Cola;L2;Noche;Causa dominante;Deshidratación;Deshidratación;32,16;33,64
+LT-26830;Pelado;L1;Noche;Causa reasignada;Caparazón blando;Cabeza rota;45,13;46,57
+LT-26831;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Deshidratación;40,34;41,82
+LT-26833;Entero;L4;Mañana;Causa reasignada;Mancha negra;Deshidratación;3,62;4,0
+LT-26836;Entero;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;4,58;6,12
+LT-26837;Cola;L4;Mañana;Causa reasignada;Error de clasificación;Deshidratación;30,57;32,04
+LT-26840;Entero;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;3,16;3,54
+LT-26841;Entero;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,67;5,06
+LT-26842;Entero;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;3,96;4,34
+LT-26843;Entero;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,74;4,13
+LT-26845;Cola;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;34,34;35,81
+LT-26846;Pelado;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;45,9;47,35
+LT-26848;Cola;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;27,12;33,01
+LT-26850;Pelado;L3;Noche;L3-Noche;Mancha negra;Mancha negra;45,48;49,81
+LT-26851;Cola;L3;Noche;L3-Noche;Mancha negra;Mancha negra;34,7;39,12
+LT-26852;Pelado;L4;Noche;Causa reasignada;Caparazón blando;Deshidratación;46,21;47,66
+LT-26853;Pelado;L4;Noche;Causa reasignada;Caparazón blando;Cabeza rota;45,8;47,25
+LT-26858;Pelado;L1;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;42,8;44,25
+LT-26859;Cola;L2;Noche;Causa reasignada;Caparazón blando;Cabeza rota;34,81;36,28
+LT-26861;Cola;L1;Noche;Causa reasignada;Error de clasificación;Cabeza rota;39,68;41,15
+LT-26862;Entero;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;3,76;4,14
+LT-26863;Cola;L1;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;37,88;39,35
+LT-26864;Cola;L1;Mañana;Causa reasignada;Error de clasificación;Deshidratación;38,7;40,17
+LT-26865;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;34,81;36,28
+LT-26866;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;34,37;35,84
+LT-26867;Entero;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,74;4,12
+LT-26869;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;4,68;5,07
+LT-26870;Pelado;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;45,69;51,48
+LT-26871;Entero;L3;Noche;L3-Noche;Error de clasificación;Error de clasificación;4,19;5,34
+LT-26872;Entero;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;3,1;3,48
+LT-26873;Cola;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;32,1;33,57
+LT-26874;Cola;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Deshidratación;41,43;47,32
+LT-26875;Cola;L2;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;34,47;35,94
+LT-26876;Cola;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;32,68;34,15
+LT-26879;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;36,73;42,62
+LT-26880;Cola;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;34,59;36,06
+LT-26883;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;2,89;4,43
+LT-26886;Pelado;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;50,55;52,0
+LT-26887;Cola;L1;Tarde;Causa reasignada;Mancha negra;Cabeza rota;35,26;36,73
+LT-26889;Cola;L2;Tarde;Causa reasignada;Mancha negra;Cabeza rota;34,72;36,19
+LT-26890;Entero;L4;Noche;Causa dominante;Deshidratación;Deshidratación;6,19;6,58
+LT-26892;Cola;L3;Tarde;Causa reasignada;Caparazón blando;Deshidratación;32,57;34,04
+LT-26893;Pelado;L3;Noche;L3-Noche;Error de clasificación;Error de clasificación;46,77;51,11
+LT-26894;Cola;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;32,77;34,25
+LT-26896;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;43,96;45,4
+LT-26899;Cola;L2;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;31,55;33,02
+LT-26901;Pelado;L1;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;43,78;45,22
+LT-26902;Cola;L2;Noche;Causa dominante;Deshidratación;Deshidratación;36,18;37,66
+LT-26903;Cola;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;31,36;32,83
+LT-26904;Pelado;L1;Noche;Causa reasignada;Error de clasificación;Deshidratación;47,14;48,59
+LT-26909;Pelado;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;46,25;47,7
+LT-26910;Entero;L4;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;5,33;5,72
+LT-26911;Entero;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;4,25;4,64
+LT-26912;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;36,69;38,16
+LT-26913;Pelado;L2;Noche;Causa reasignada;Caparazón blando;Cabeza rota;45,05;46,5
+LT-26914;Pelado;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;41,92;43,37
+LT-26915;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,61;3,99
+LT-26916;Entero;L4;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;3,03;3,42
+LT-26917;Pelado;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;41,16;42,61
+LT-26919;Entero;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;3,1;4,64
+LT-26920;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;4,26;4,64
+LT-26921;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;31,09;32,57
+LT-26922;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,89;47,34
+LT-26923;Pelado;L2;Mañana;Causa reasignada;Mancha negra;Cabeza rota;43,53;44,98
+LT-26924;Pelado;L3;Noche;L3-Noche;Tamaño fuera de rango;Tamaño fuera de rango;49,22;53,56
+LT-26925;Entero;L1;Tarde;Causa reasignada;Caparazón blando;Deshidratación;4,26;4,64
+LT-26926;Cola;L1;Tarde;Causa reasignada;Error de clasificación;Deshidratación;38,71;40,18
+LT-26928;Entero;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;4,04;4,43
+LT-26929;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;3,21;3,6
+LT-26931;Entero;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;3,79;4,18
+LT-26932;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;32,82;34,29
+LT-26933;Pelado;L1;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;41,35;42,8
+LT-26934;Entero;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;2,87;3,25
+LT-26935;Cola;L3;Tarde;Causa reasignada;Mancha negra;Cabeza rota;27,98;29,45
+LT-26937;Pelado;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;46,88;48,33
+LT-26938;Pelado;L2;Noche;Causa reasignada;Error de clasificación;Cabeza rota;40,2;41,65
+LT-26939;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;30,9;32,37
+LT-26940;Pelado;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;50,37;51,82
+LT-26941;Entero;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;3,49;3,88
+LT-26942;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;35,96;41,85
+LT-26943;Entero;L1;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,51;4,9
+LT-26944;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;36,99;38,46
+LT-26945;Cola;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;30,43;36,32
+LT-26946;Entero;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;3,81;4,2
+LT-26947;Pelado;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;40,15;41,59
+LT-26949;Entero;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;2,72;3,11
+LT-26950;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,16;3,55
+LT-26951;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;31,88;33,35
+LT-26952;Cola;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;30,51;31,98
+LT-26953;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;39,06;40,53
+LT-26954;Entero;L2;Tarde;Causa reasignada;Mancha negra;Cabeza rota;5,94;6,32
+LT-26955;Pelado;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;43,57;49,35
+LT-26956;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;41,04;42,48
+LT-26957;Cola;L1;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;28,29;29,76
+LT-26959;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;44,05;45,5
+LT-26960;Pelado;L2;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;43,05;44,49
+LT-26961;Cola;L2;Noche;Causa reasignada;Mancha negra;Cabeza rota;35,66;37,14
+LT-26962;Pelado;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;46,19;47,63
+LT-26963;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;45,97;47,41
+LT-26965;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;31,7;37,58
+LT-26966;Entero;L3;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;4,53;4,92
+LT-26967;Entero;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,01;4,39
+LT-26968;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;37,66;39,14
+LT-26970;Cola;L1;Mañana;Causa reasignada;Error de clasificación;Deshidratación;30,73;32,21
+LT-26971;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;30,7;32,17
+LT-26972;Cola;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;32,73;34,2
+LT-26973;Pelado;L2;Mañana;Causa reasignada;Error de clasificación;Deshidratación;41,83;43,28
+LT-26974;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;4,6;4,99
+LT-26976;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;48,3;49,74
+LT-26979;Pelado;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;48,6;50,04
+LT-26980;Pelado;L4;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;46,41;47,85
+LT-26981;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;35,2;36,68
+LT-26982;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;39,44;40,91
+LT-26985;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;42,49;43,93
+LT-26987;Cola;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;38,71;40,18
+LT-26988;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,96;4,35
+LT-26989;Entero;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;5,05;6,59
+LT-26991;Entero;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;3,96;4,34
+LT-26992;Pelado;L2;Noche;Causa dominante;Deshidratación;Deshidratación;44,88;46,33
+LT-26993;Cola;L4;Mañana;Causa reasignada;Error de clasificación;Deshidratación;32,82;34,29
+LT-26994;Pelado;L2;Mañana;Causa reasignada;Mancha negra;Deshidratación;52,15;53,6
+LT-26995;Cola;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;34,8;36,27
+LT-26996;Entero;L3;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,67;4,06
+LT-26997;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;4,02;4,41
+LT-26999;Entero;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,39;3,78
+LT-27000;Pelado;L4;Noche;Causa reasignada;Caparazón blando;Cabeza rota;47,95;49,4
+LT-27001;Entero;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;3,5;3,88
+LT-27002;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;32,51;33,98
+LT-27004;Entero;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;5,07;5,46
+LT-27005;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;4,41;4,8
+LT-27007;Entero;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;3,81;4,19
+LT-27008;Cola;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;32,59;34,06
+LT-27009;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Cabeza rota;32,02;33,49
+LT-27010;Entero;L2;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,16;3,55
+LT-27011;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;43,15;44,59
+LT-27012;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;41,9;43,34
+LT-27013;Cola;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;30,31;31,78
+LT-27015;Entero;L1;Tarde;Causa reasignada;Mancha negra;Cabeza rota;4,19;4,57
+LT-27016;Entero;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;5,36;5,74
+LT-27017;Cola;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;32,99;34,47
+LT-27019;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;4,25;4,64
+LT-27021;Cola;L4;Tarde;Causa reasignada;Mancha negra;Cabeza rota;37,23;38,7
+LT-27023;Entero;L4;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;4,26;4,65
+LT-27025;Pelado;L2;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;43,93;45,37
+LT-27028;Entero;L1;Noche;Causa reasignada;Tamaño fuera de rango;Cabeza rota;3,5;3,89
+LT-27029;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;31,63;33,1
+LT-27030;Cola;L1;Tarde;Causa reasignada;Caparazón blando;Deshidratación;36,32;37,79
+LT-27031;Pelado;L2;Noche;Causa reasignada;Error de clasificación;Deshidratación;48,59;50,04
+LT-27032;Cola;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;32,28;33,75
+LT-27034;Pelado;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;41,9;43,34
+LT-27036;Cola;L4;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;32,93;34,4
+LT-27038;Entero;L3;Mañana;Causa dominante;Deshidratación;Deshidratación;3,46;3,84
+LT-27039;Pelado;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Cabeza rota;48,04;49,48
+LT-27040;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;44,26;45,71
+LT-27041;Entero;L3;Mañana;Causa reasignada;Mancha negra;Deshidratación;3,48;3,87
+LT-27043;Entero;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,2;4,59
+LT-27044;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;4,72;5,1
+LT-27047;Pelado;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;49,29;50,73
+LT-27048;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;44,08;45,52
+LT-27050;Entero;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;4,38;5,92
+LT-27051;Entero;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;3,33;3,71
+LT-27052;Entero;L1;Tarde;Causa reasignada;Mancha negra;Cabeza rota;4,93;5,32
+LT-27055;Cola;L3;Noche;Causa reasignada + L3-Noche;Tamaño fuera de rango;Deshidratación;37,06;42,95
+LT-27056;Entero;L4;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;5,38;5,76
+LT-27058;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;34,66;36,13
+LT-27059;Entero;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;5,21;5,59
+LT-27062;Pelado;L1;Noche;Causa reasignada;Caparazón blando;Deshidratación;45,02;46,46
+LT-27063;Entero;L4;Noche;Causa dominante;Deshidratación;Deshidratación;4,16;4,54
+LT-27064;Pelado;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;46,09;47,53
+LT-27065;Pelado;L1;Mañana;Causa dominante;Cabeza rota;Cabeza rota;40,93;42,38
+LT-27069;Pelado;L2;Mañana;Causa reasignada;Error de clasificación;Deshidratación;43,07;44,51
+LT-27070;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;36,9;38,38
+LT-27073;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;3,02;3,41
+LT-27074;Pelado;L2;Noche;Causa reasignada;Caparazón blando;Deshidratación;43,62;45,06
+LT-27075;Pelado;L2;Mañana;Causa reasignada;Caparazón blando;Deshidratación;46,76;48,21
+LT-27076;Pelado;L4;Noche;Causa reasignada;Mancha negra;Deshidratación;46,78;48,23
+LT-27078;Pelado;L1;Noche;Causa dominante;Deshidratación;Deshidratación;45,48;46,93
+LT-27082;Pelado;L3;Mañana;Causa reasignada;Caparazón blando;Deshidratación;44,48;45,92
+LT-27085;Entero;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;3,98;4,36
+LT-27088;Cola;L2;Noche;Causa reasignada;Mancha negra;Deshidratación;34,55;36,02
+LT-27089;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;34,5;40,39
+LT-27092;Entero;L3;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,05;4,43
+LT-27093;Pelado;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;47,67;49,11
+LT-27094;Cola;L2;Mañana;Causa reasignada;Error de clasificación;Deshidratación;34,7;36,17
+LT-27096;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;3,57;3,95
+LT-27097;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;46,72;48,16
+LT-27099;Pelado;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;47,6;49,04
+LT-27101;Pelado;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Cabeza rota;46,77;52,55
+LT-27102;Cola;L2;Noche;Causa dominante;Cabeza rota;Cabeza rota;34,7;36,18
+LT-27103;Cola;L3;Noche;Causa dominante + L3-Noche;Cabeza rota;Cabeza rota;35,73;41,62
+LT-27105;Pelado;L2;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;43,04;44,49
+LT-27106;Entero;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;3,5;3,88
+LT-27107;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;35,54;37,02
+LT-27108;Pelado;L4;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;46,25;47,69
+LT-27109;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;3,34;3,73
+LT-27110;Pelado;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;44,78;46,22
+LT-27111;Cola;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;34,72;36,19
+LT-27112;Pelado;L4;Mañana;Causa reasignada;Mancha negra;Deshidratación;38,35;39,8
+LT-27113;Pelado;L2;Tarde;Causa reasignada;Caparazón blando;Deshidratación;44,34;45,79
+LT-27114;Cola;L1;Mañana;Causa reasignada;Mancha negra;Cabeza rota;34,53;36,0
+LT-27115;Pelado;L4;Noche;Causa dominante;Deshidratación;Deshidratación;44,52;45,97
+LT-27116;Cola;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Cabeza rota;39,25;45,13
+LT-27118;Cola;L3;Tarde;Causa dominante;Cabeza rota;Cabeza rota;32,53;34,0
+LT-27119;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;37,16;38,61
+LT-27120;Entero;L3;Tarde;Causa dominante;Deshidratación;Deshidratación;3,62;4,0
+LT-27121;Entero;L3;Tarde;Causa reasignada;Error de clasificación;Deshidratación;3,68;4,07
+LT-27122;Pelado;L2;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;43,47;44,92
+LT-27123;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;38,32;39,79
+LT-27124;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;37,58;39,05
+LT-27127;Pelado;L4;Tarde;Causa reasignada;Error de clasificación;Deshidratación;48,08;49,52
+LT-27129;Cola;L1;Tarde;Causa dominante;Deshidratación;Deshidratación;32,55;34,02
+LT-27130;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;39,85;41,3
+LT-27131;Entero;L2;Tarde;Causa dominante;Deshidratación;Deshidratación;3,65;4,03
+LT-27134;Pelado;L4;Tarde;Causa reasignada;Mancha negra;Cabeza rota;45,19;46,63
+LT-27135;Pelado;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;42,7;44,15
+LT-27136;Pelado;L4;Tarde;Causa dominante;Deshidratación;Deshidratación;41,45;42,89
+LT-27137;Entero;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,44;4,83
+LT-27138;Cola;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;29,71;31,18
+LT-27139;Pelado;L1;Noche;Causa reasignada;Mancha negra;Deshidratación;46,65;48,1
+LT-27140;Entero;L4;Noche;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,65;5,04
+LT-27141;Entero;L4;Tarde;Causa dominante;Cabeza rota;Cabeza rota;4,35;4,73
+LT-27142;Entero;L1;Mañana;Causa dominante;Deshidratación;Deshidratación;3,82;4,21
+LT-27143;Pelado;L3;Tarde;Causa reasignada;Error de clasificación;Cabeza rota;46,7;48,14
+LT-27144;Pelado;L4;Noche;Causa reasignada;Error de clasificación;Cabeza rota;45,51;46,96
+LT-27145;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;32,67;34,14
+LT-27148;Cola;L3;Noche;Causa reasignada + L3-Noche;Mancha negra;Deshidratación;37,33;43,21
+LT-27149;Cola;L4;Noche;Causa dominante;Deshidratación;Deshidratación;27,74;29,22
+LT-27151;Entero;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;5,17;6,71
+LT-27152;Pelado;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;45,09;46,53
+LT-27153;Pelado;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;46,68;48,12
+LT-27154;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;36,68;38,15
+LT-27155;Cola;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;33,07;34,54
+LT-27156;Entero;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;4,44;4,82
+LT-27157;Pelado;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;42,57;48,36
+LT-27160;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;37,92;39,4
+LT-27163;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,48;3,87
+LT-27164;Entero;L3;Noche;L3-Noche;Mancha negra;Mancha negra;4,59;5,74
+LT-27166;Pelado;L2;Tarde;Causa reasignada;Error de clasificación;Deshidratación;46,07;47,52
+LT-27167;Entero;L1;Mañana;Causa reasignada;Caparazón blando;Deshidratación;4,6;4,98
+LT-27168;Entero;L1;Noche;Causa dominante;Deshidratación;Deshidratación;3,93;4,31
+LT-27169;Pelado;L4;Mañana;Causa reasignada;Caparazón blando;Deshidratación;48,03;49,48
+LT-27170;Cola;L4;Noche;Causa dominante;Cabeza rota;Cabeza rota;34,09;35,56
+LT-27172;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;32,07;33,54
+LT-27173;Pelado;L1;Noche;Causa dominante;Cabeza rota;Cabeza rota;48,05;49,5
+LT-27174;Cola;L2;Tarde;Causa reasignada;Caparazón blando;Cabeza rota;32,7;34,17
+LT-27175;Cola;L4;Tarde;Causa reasignada;Caparazón blando;Deshidratación;36,05;37,52
+LT-27176;Pelado;L1;Tarde;Causa reasignada;Tamaño fuera de rango;Deshidratación;44,79;46,23
+LT-27177;Cola;L4;Mañana;Causa dominante;Deshidratación;Deshidratación;31,84;33,31
+LT-27179;Cola;L3;Tarde;Causa reasignada;Mancha negra;Deshidratación;39,15;40,62
+LT-27180;Entero;L2;Mañana;Causa reasignada;Caparazón blando;Cabeza rota;4,16;4,55
+LT-27182;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;4,24;4,63
+LT-27183;Entero;L2;Mañana;Causa dominante;Cabeza rota;Cabeza rota;3,88;4,27
+LT-27184;Entero;L1;Tarde;Causa dominante;Cabeza rota;Cabeza rota;6,76;7,15
+LT-27185;Pelado;L4;Mañana;Causa dominante;Cabeza rota;Cabeza rota;45,86;47,3
+LT-27186;Cola;L2;Mañana;Causa dominante;Deshidratación;Deshidratación;33,86;35,33
+LT-27187;Cola;L2;Tarde;Causa dominante;Cabeza rota;Cabeza rota;39,26;40,73
+LT-27188;Pelado;L3;Tarde;Causa reasignada;Error de clasificación;Deshidratación;39,48;40,92
+LT-27189;Entero;L3;Mañana;Causa reasignada;Error de clasificación;Deshidratación;4,08;4,46
+LT-27190;Pelado;L3;Noche;Causa dominante + L3-Noche;Deshidratación;Deshidratación;50,98;56,77
+LT-27191;Cola;L2;Noche;Causa dominante;Deshidratación;Deshidratación;34,65;36,12
+LT-27193;Cola;L1;Mañana;Causa reasignada;Tamaño fuera de rango;Deshidratación;33,81;35,28
+LT-27195;Entero;L3;Noche;Causa reasignada + L3-Noche;Error de clasificación;Deshidratación;4,3;5,84
+LT-27196;Cola;L3;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;32,48;33,96
+LT-27197;Entero;L3;Noche;Causa reasignada + L3-Noche;Caparazón blando;Deshidratación;3,45;4,99
+LT-27198;Cola;L4;Mañana;Causa reasignada;Tamaño fuera de rango;Cabeza rota;33,32;34,79

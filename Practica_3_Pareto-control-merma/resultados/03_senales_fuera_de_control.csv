@@ -1,0 +1,73 @@
+﻿grafico;proceso;fecha;lote_id;lotes_del_dia;linea;turno;causa_merma;valor_pct_merma;regla_incumplida
+I-MR;Entero;2026-09-12;LT-26150;;L2;Mañana;Cabeza rota;4,49;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-12;LT-26152;;L3;Noche;Cabeza rota;4,89;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-12;LT-26155;;L3;Noche;Cabeza rota;6,83;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-12;LT-26158;;L2;Noche;Deshidratación;4,98;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-13;LT-26161;;L3;Noche;SIN DATO;4,5;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-13;LT-26162;;L3;Noche;Deshidratación;4,54;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-13;LT-26163;;L1;Mañana;Deshidratación;4,65;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-09-13;LT-26165;;L2;Mañana;Cabeza rota;4,93;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-18;LT-26624;;L3;Noche;Deshidratación;7,18;R1: 1 punto fuera de ±3σ
+I-MR;Entero;2026-10-19;LT-26634;;L4;Mañana;Deshidratación;5,46;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Entero;2026-10-19;LT-26635;;L3;Noche;Cabeza rota;6,98;"R2: 2 de 3 más allá de 2σ (mismo lado); R3: 4 de 5 más allá de 1σ (mismo lado)"
+I-MR;Entero;2026-10-19;LT-26636;;L3;Noche;Deshidratación;5,9;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Entero;2026-10-19;LT-26638;;L4;Noche;Deshidratación;6,38;"R2: 2 de 3 más allá de 2σ (mismo lado); R3: 4 de 5 más allá de 1σ (mismo lado)"
+I-MR;Entero;2026-10-26;LT-26729;;L2;Tarde;Deshidratación;3,42;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-27;LT-26736;;L4;Noche;Deshidratación;3,33;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-28;LT-26740;;L2;Tarde;Deshidratación;4,25;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-28;LT-26749;;L1;Mañana;Cabeza rota;4,24;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-28;LT-26752;;L4;Tarde;Cabeza rota;4,16;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-28;LT-26755;;L4;Tarde;Mancha negra;3,88;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-29;LT-26763;;L3;Mañana;Deshidratación;4,42;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-10-29;LT-26767;;L1;Noche;Deshidratación;4,3;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-21;LT-27068;;L2;Tarde;SIN DATO;3,23;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-21;LT-27073;;L3;Tarde;Deshidratación;3,41;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-22;LT-27083;;L2;Mañana;Mancha negra;4,07;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-22;LT-27085;;L2;Mañana;Deshidratación;4,36;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-23;LT-27092;;L3;Tarde;Deshidratación;4,43;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-23;LT-27096;;L3;Tarde;Cabeza rota;3,95;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-24;LT-27106;;L1;Noche;Cabeza rota;3,88;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-24;LT-27109;;L1;Tarde;Cabeza rota;3,73;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-24;LT-27120;;L3;Tarde;Deshidratación;4,0;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-24;LT-27121;;L3;Tarde;Deshidratación;4,07;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-25;LT-27125;;L1;Mañana;Mancha negra;4,06;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-25;LT-27131;;L2;Tarde;Deshidratación;4,03;R4: 8 seguidos del mismo lado
+I-MR;Entero;2026-11-29;LT-27184;;L1;Tarde;Cabeza rota;7,15;R1: 1 punto fuera de ±3σ
+X̄-R;Entero;2026-09-28;;3,0;;;;3,61;R3: 4 de 5 más allá de 1σ (mismo lado)
+X̄-R;Entero;2026-09-29;;8,0;;;;4,1;R3: 4 de 5 más allá de 1σ (mismo lado)
+X̄-R;Entero;2026-10-01;;6,0;;;;4,08;R3: 4 de 5 más allá de 1σ (mismo lado)
+X̄-R;Entero;2026-10-04;;2,0;;;;3,36;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Cola;2026-09-14;LT-26191;;L3;Noche;Deshidratación;46,22;R1: 1 punto fuera de ±3σ
+I-MR;Cola;2026-10-20;LT-26642;;L4;Noche;Deshidratación;40,66;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Cola;2026-10-20;LT-26644;;L1;Mañana;Mancha negra;42,25;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Cola;2026-10-20;LT-26646;;L3;Noche;Deshidratación;45,26;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Cola;2026-10-20;LT-26653;;L3;Noche;Cabeza rota;42,82;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Cola;2026-10-27;LT-26739;;L1;Noche;Deshidratación;34,37;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26742;;L4;Tarde;Cabeza rota;32,79;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26743;;L2;Tarde;Cabeza rota;36,32;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26745;;L1;Noche;Cabeza rota;34,25;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26746;;L1;Noche;Deshidratación;34,13;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26747;;L1;Mañana;Mancha negra;36,57;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26748;;L2;Tarde;Cabeza rota;35,77;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-10-28;LT-26753;;L4;Mañana;Mancha negra;36,41;R4: 8 seguidos del mismo lado
+I-MR;Cola;2026-11-06;LT-26874;;L3;Noche;Deshidratación;47,32;R1: 1 punto fuera de ±3σ
+X̄-R;Cola;2026-10-13;;6,0;;;;40,53;R1: 1 punto fuera de ±3σ
+X̄-R;Cola;2026-10-20;;4,0;;;;42,75;R1: 1 punto fuera de ±3σ
+I-MR;Pelado;2026-09-02;LT-26022;;L4;Noche;Cabeza rota;53,34;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-09-02;LT-26024;;L3;Mañana;Deshidratación;51,08;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-09-03;LT-26030;;L4;Mañana;Cabeza rota;51,2;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-09-03;LT-26031;;L3;Noche;Cabeza rota;51,45;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-09-28;LT-26347;;L2;Mañana;Deshidratación;55,71;R1: 1 punto fuera de ±3σ
+I-MR;Pelado;2026-10-04;LT-26431;;L3;Mañana;Cabeza rota;41,8;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-10-05;LT-26433;;L2;Noche;Cabeza rota;43,22;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-10-06;LT-26447;;L1;Mañana;Deshidratación;41,9;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-10-06;LT-26448;;L1;Tarde;Deshidratación;42,7;R3: 4 de 5 más allá de 1σ (mismo lado)
+I-MR;Pelado;2026-11-01;LT-26806;;L2;Mañana;Cabeza rota;48,22;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-01;LT-26808;;L4;Noche;Cabeza rota;49,95;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-01;LT-26809;;L2;Tarde;Tamaño fuera de rango;47,77;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-02;LT-26810;;L3;Tarde;Cabeza rota;47,78;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-02;LT-26811;;L1;Mañana;Cabeza rota;49,23;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-02;LT-26812;;L4;Mañana;Cabeza rota;48,7;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-02;LT-26813;;L3;Noche;Deshidratación;49,46;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-02;LT-26815;;L3;Noche;Deshidratación;52,04;R4: 8 seguidos del mismo lado
+I-MR;Pelado;2026-11-30;LT-27190;;L3;Noche;Deshidratación;56,77;R1: 1 punto fuera de ±3σ
