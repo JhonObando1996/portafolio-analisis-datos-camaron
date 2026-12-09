@@ -1,0 +1,5 @@
+# Archivos binarios: git nunca debe cambiar sus saltos de linea
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.eml -text
